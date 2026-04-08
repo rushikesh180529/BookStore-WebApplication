@@ -1,0 +1,82 @@
+[
+  {
+    "id": "6517348314d47252a6a2b66d",
+    "name": "Story Book",
+    "title": "Green, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 6,
+    "category": "Free",
+    "image": "https://assets.visme.co/templates/banners/thumbnails/i_Bedtime-Story-Book-Cover_full.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b66e",
+    "name": "Adventure Tales",
+    "title": "Thrilling adventures across magical realms.",
+    "price": 10,
+    "category": "Fiction",
+    "image": "https://img.freepik.com/free-vector/open-book-with-landscape-pages_23-2148525698.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b66f",
+    "name": "Learning Python",
+    "title": "Comprehensive guide to mastering Python programming.",
+    "price": 25,
+    "category": "Education",
+    "image": "https://img.freepik.com/free-vector/education-concept-with-books-laptop_23-2148525678.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b670",
+    "name": "Science Encyclopedia",
+    "title": "Discover the secrets of the universe.",
+    "price": 15,
+    "category": "Education",
+    "image": "https://img.freepik.com/free-vector/science-illustration-with-books-objects_23-2148525689.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b671",
+    "name": "Cooking Delight",
+    "title": "Delicious recipes for every occasion.",
+    "price": 12,
+    "category": "Lifestyle",
+    "image": "https://img.freepik.com/free-vector/cooking-concept-with-books-utensils_23-2148525690.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b672",
+    "name": "The Art of Painting",
+    "title": "A journey through colors and creativity.",
+    "price": 20,
+    "category": "Art",
+    "image": "https://img.freepik.com/free-vector/art-concept-flat-design_23-2148525695.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b673",
+    "name": "Travel Diaries",
+    "title": "Explore the wonders of the world.",
+    "price": 18,
+    "category": "Travel",
+    "image": "https://img.freepik.com/free-vector/travel-concept-with-books-world_23-2148525692.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b674",
+    "name": "Mindfulness Meditation",
+    "title": "Achieve peace through guided practices.",
+    "price": 8,
+    "category": "Health",
+    "image": "https://img.freepik.com/free-vector/meditation-concept-with-books_23-2148525691.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b675",
+    "name": "Fantasy Realms",
+    "title": "Epic tales of magic and heroism.",
+    "price": 14,
+    "category": "Fantasy",
+    "image": "https://img.freepik.com/free-vector/fantasy-landscape-with-books_23-2148525687.jpg"
+  },
+  {
+    "id": "6517348314d47252a6a2b676",
+    "name": "History Chronicles",
+    "title": "A deep dive into the world's greatest events.",
+    "price": 16,
+    "category": "History",
+    "image": "https://img.freepik.com/free-vector/history-book-concept_23-2148525693.jpg"
+  }
+]
